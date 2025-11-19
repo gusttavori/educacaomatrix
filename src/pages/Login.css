@@ -1,0 +1,136 @@
+/* src/pages/Login.css */
+
+.login-page-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  /* O fundo cinza-claro já está no body, mas podemos garantir aqui */
+  background-color: #fcfffc; 
+}
+
+.login-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+  padding: 40px 50px;
+  width: 100%;
+  max-width: 450px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.login-logo {
+  height: 60px; 
+  margin-bottom: 30px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #555;
+  font-weight: 500;
+}
+
+.input-group input {
+background-color: #f2f7f2;
+color: #333;
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc; 
+  border-radius: 8px;
+  box-sizing: border-box; 
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #7CB342; /* Borda verde ao focar */
+  box-shadow: 0 0 0 2px rgba(124, 179, 66, 0.2);
+}
+
+.forgot-password-link {
+  text-align: right;
+  font-size: 0.85rem;
+  color: #777;
+  text-decoration: none;
+  margin-top: -10px; /* Puxa para perto do campo de senha */
+  margin-bottom: 25px;
+  display: block;
+}
+
+.forgot-password-link:hover {
+  text-decoration: underline;
+}
+
+.login-button {
+  background-color: #7CB342;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+  background-color: #689F38;
+}
+
+.signup-link {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.signup-link a {
+  color: #7CB342;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+.admin-login-title {
+  font-size: 1.5rem;
+  color: #333;
+  font-weight: 600;
+  margin-top: -15px; /* Puxa para mais perto da logo */
+  margin-bottom: 25px;
+}
+
+.admin-back-link {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.admin-back-link a {
+  color: #777; /* Menos destaque que o link de cadastro */
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-flex; /* Para alinhar o ícone e o texto */
+  align-items: center;
+}
+
+.admin-back-link a:hover {
+  text-decoration: underline;
+}

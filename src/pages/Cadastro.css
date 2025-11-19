@@ -1,0 +1,114 @@
+/* Reset básico e fonte */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fundo geral da tela (verde bem claro/menta) */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #FAFDFC; /* Cor de fundo muito suave */
+}
+
+/* O cartão branco central */
+.card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 450px; /* Limite de largura para telas grandes */
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* Sombra suave */
+}
+
+/* Estilo da Logo */
+.logo-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.logo {
+  width: auto; /* Ajuste conforme o tamanho real da sua imagem */
+  height: 60px;
+}
+
+/* Grupos de input (Label + Input) */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.input-group input {
+  padding: 8px 15px;
+  font-size: 14px;
+  border: 1px solid #AECB86; /* Borda verde clara característica da imagem */
+  border-radius: 8px;
+  outline: none;
+  color: #555;
+  background-color: #FCFCFC;
+  transition: border-color 0.3s;
+}
+
+.input-group input::placeholder {
+  color: #999;
+}
+
+.input-group input:focus {
+  border-color: #7DB634; /* Verde mais forte ao focar */
+}
+
+/* Botão Cadastrar */
+.btn-cadastrar {
+  width: 100%;
+  padding: 8px;
+  background-color: #7DB634; /* Verde oliva/abacate da imagem */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+
+.btn-cadastrar:hover {
+  background-color: #6CA02B; /* Escurece levemente ao passar o mouse */
+}
+
+/* Estilo para o botão de Voltar */
+.btn-voltar {
+  /* Remove a aparência de botão padrão */
+  background: none;
+  border: none;
+  
+  /* Cor e estilo */
+  color: #7DB634; /* Cor verde que usamos no projeto */
+  font-size: 14px;
+  font-weight: 600;
+  
+  /* Alinhamento e cursor */
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 20px; /* Espaço entre o botão e a logo */
+  text-align: left;
+}
+
+.btn-voltar:hover {
+  text-decoration: underline;
+  color: #6CA02B;
+}

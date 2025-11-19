@@ -1,0 +1,262 @@
+/* ---------------------------------- */
+/* Container Geral e Fundo */
+/* ---------------------------------- */
+
+.comprovante-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #F8FDF9; /* Fundo suave */
+    font-family: 'Outfit', sans-serif; 
+}
+
+.comprovante-card {
+    background-color: #ffffff;
+    width: 90%;
+    max-width: 670px; /* Largura focada no conteúdo */
+    padding: 40px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    text-align: center; /* Centraliza o status header */
+}
+
+/* ---------------------------------- */
+/* 1. Status Principal */
+/* ---------------------------------- */
+
+.status-header {
+    padding-bottom: 30px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 30px;
+}
+
+.status-icon {
+    font-size: 36px;
+    color: #7DB634; /* Verde principal */
+    margin-bottom: 10px;
+}
+
+.status-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.status-subtitle {
+    font-size: 14px;
+    color: #777;
+}
+
+/* ---------------------------------- */
+/* 2. Box de Protocolo */
+/* ---------------------------------- */
+
+.protocol-box {
+    background-color: #e6ffe6; /* Verde muito claro */
+    border: 1px solid #c2f0c2;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.protocol-label {
+    display: block;
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.protocol-number {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: #387019; /* Verde escuro para destaque */
+}
+
+.protocol-hint {
+    font-size: 12px;
+    color: #777;
+    margin-top: 5px;
+}
+
+/* ---------------------------------- */
+/* 3. Resumo dos Dados */
+/* ---------------------------------- */
+
+.resumo-section {
+    text-align: left; /* Alinha o conteúdo do resumo à esquerda */
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eee;
+}
+
+.resumo-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.resumo-subtitle {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.data-group-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.data-group {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.data-group span {
+    font-size: 14px;
+    color: #555;
+}
+
+.data-group strong {
+    color: #333;
+    font-weight: 600;
+}
+
+/* Lista de Documentos */
+.documentos-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 0;
+}
+
+.document-item {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #555;
+}
+
+.doc-status-icon {
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.status-ok {
+    color: #7DB634; /* Verde para documentos enviados/OK */
+}
+
+.status-optional {
+    color: #ccc; /* Cinza para opcionais não enviados */
+}
+
+
+/* ---------------------------------- */
+/* 4. Próximos Passos (Box Azul Claro) */
+/* ---------------------------------- */
+.proximos-passos-box {
+    background-color: #e6f3ff; /* Azul clarinho */
+    border: 1px solid #b8daff;
+    color: #004085;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.proximos-passos-box .box-title {
+    font-size: 16px;
+    color: #007BFF;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.proximos-passos-box .passos-list {
+    list-style: none;
+    padding-left: 0;
+    font-size: 14px;
+}
+
+.proximos-passos-box .passos-list li {
+    margin-bottom: 8px;
+    padding-left: 1.2em;
+    position: relative;
+}
+
+.proximos-passos-box .passos-list li:before {
+    content: '•'; 
+    position: absolute;
+    left: 0;
+    color: #007BFF; /* Azul da Box */
+    font-size: 1.2em;
+    line-height: 1;
+}
+
+/* ---------------------------------- */
+/* 5. Rodapé de Ações */
+/* ---------------------------------- */
+
+.action-footer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-action {
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, opacity 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid transparent;
+}
+
+.btn-download {
+    background-color: #f0f0f0;
+    color: #555;
+    border-color: #ccc;
+}
+
+.btn-download:hover {
+    background-color: #e0e0e0;
+}
+
+.btn-acompanhar, .btn-inicio {
+    background-color: #7DB634;
+    color: white;
+}
+
+.btn-acompanhar:hover, .btn-inicio:hover {
+    background-color: #6CA02B;
+}
+
+@media (max-width: 600px) {
+    .comprovante-card {
+        padding: 20px;
+    }
+    .data-group {
+        grid-template-columns: 1fr;
+    }
+    .action-footer {
+        flex-direction: column;
+    }
+}

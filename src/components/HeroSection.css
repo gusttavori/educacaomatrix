@@ -1,0 +1,72 @@
+/* ARQUIVO: src/components/HeroSection.css */
+
+.hero-section {
+  flex-grow: 1; /* <-- Essa é a linha MÁGICA que faz ele ocupar o resto da altura */
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #fcfffc; /* Fundo verde claro */
+  padding: 275px 0;
+  box-sizing: border-box;
+}
+
+.hero-title {
+  font-size: 2.8rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-description {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 40px;
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.hero-button {
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  white-space: nowrap;
+}
+
+.hero-button.primary {
+  background-color: #7CB342;
+  color: white;
+}
+
+.hero-button.primary:hover {
+  background-color: #689F38;
+  transform: translateY(-2px);
+}
+
+.hero-button.secondary {
+  background-color: #2C3E50;
+  color: white;
+}
+
+.hero-button.secondary:hover {
+  background-color: #22303c;
+  transform: translateY(-2px);
+}
+
+.button-icon {
+  margin-right: 10px;
+  font-size: 1.3em;
+}

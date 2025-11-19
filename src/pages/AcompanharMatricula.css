@@ -1,0 +1,360 @@
+/* ---------------------------------- */
+/* Container Geral */
+/* ---------------------------------- */
+.acompanhar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #F8FDF9; /* Fundo suave */
+  font-family: 'Outfit', sans-serif; 
+}
+
+.acompanhar-card {
+  background-color: #ffffff;
+  width: 90%;
+  max-width: 800px; 
+  padding: 40px;
+  margin-top: 30px;
+  margin-bottom: 50px;
+  border-radius: 10px; /* Raio ajustado */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.main-title {
+  font-size: 20px;
+  font-weight: 700; /* Peso ajustado */
+  color: #333;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.main-subtitle {
+  font-size: 16px;
+  color: #777;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* ---------------------------------- */
+/* Barra de Pesquisa */
+/* ---------------------------------- */
+.search-box {
+  margin-bottom: 40px;
+  padding: 0 50px;
+}
+
+.search-box label {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.input-with-icon {
+  display: flex;
+  border: 2px solid #AECB86; /* Borda verde suave */
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.3s;
+}
+
+.input-with-icon:focus-within {
+  border-color: #7DB634; /* Borda verde forte ao focar */
+}
+
+.input-with-icon input {
+  background-color: #fdfffa;
+  color: #000;
+  flex-grow: 1;
+  padding: 10px 15px; /* Padding ajustado */
+  border: none;
+  outline: none;
+  font-size: 12px;
+}
+
+.btn-search {
+  background-color: #AECB86;
+  color: white;
+  border: none;
+  padding: 10px 15px; /* Padding ajustado */
+  border-radius: 0; /* Removendo border-radius individual, mantido no container */
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.btn-search:hover {
+  background-color: #6CA02B;
+}
+
+.search-hint {
+  font-size: 12px;
+  color: #999;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.loading-message {
+    text-align: center;
+    color: #007BFF;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* ---------------------------------- */
+/* Boxes de Resultado */
+/* ---------------------------------- */
+.results-section > div {
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Box de Alerta de Status (Amarelo/Verde/Vermelho) --- */
+.status-alert-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.alert-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.status-alert-box .icon {
+  font-size: 30px;
+}
+
+/* ⬅️ Garante que a mensagem e a submensagem fiquem empilhadas */
+.text-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.alert-message {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+
+.alert-submessage {
+  font-size: 13px;
+}
+
+.alert-protocol {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Estilos de Cores */
+.alert-warning { /* Amarelo (Pendente) */
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.alert-warning .alert-protocol {
+  background-color: #ffe08a;
+  color: #856404;
+}
+
+.alert-success { /* Verde (Aprovado) */
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.alert-success .alert-protocol {
+  background-color: #c3e6cb;
+  color: #155724;
+}
+
+.alert-danger { /* ⬅️ CORREÇÃO: Vermelho (Recusado) */
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.alert-danger .alert-protocol {
+  background-color: #f5c6cb;
+  color: #721c24;
+}
+
+
+/* --- Títulos dos Boxes --- */
+.box-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.box-subtitle {
+  font-size: 13px;
+  color: #555;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+/* --- Box Detalhes (Verde Claro) --- */
+.details-box {
+    background-color: #f0fff0; /* Verde bem clarinho */
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.detail-label {
+    font-size: 12px;
+    color: #7DB634; /* Verde da marca */
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 2px;
+}
+
+.detail-value {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* --- Box Linha do Tempo (Verde Claro) --- */
+.timeline-box {
+    background-color: #f0fff0;
+}
+
+.timeline-items {
+    padding-left: 20px;
+    position: relative;
+}
+
+.timeline-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    position: relative;
+    border-left: 2px solid #7DB634;
+}
+
+.timeline-item:last-child {
+    border-left: none; /* Remove a linha do último item */
+    padding-bottom: 0;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -10px;
+    top: 15px;
+    width: 16px;
+    height: 16px;
+    background-color: #7DB634;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 0 2px #7DB634;
+}
+
+.timeline-item.pending .timeline-dot {
+    background-color: #ccc;
+    box-shadow: 0 0 0 2px #ccc;
+}
+
+.timeline-text {
+    flex-grow: 1;
+    margin-left: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.timeline-step {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+.timeline-details {
+    font-size: 13px;
+    color: #555;
+    margin-top: 2px;
+}
+
+.timeline-date {
+    font-size: 13px;
+    color: #777;
+    flex-shrink: 0;
+}
+
+
+/* --- Box Preciso de Ajuda? (Azul) --- */
+.help-box {
+  background-color: #e6f3ff; /* Azul clarinho */
+  border: 1px solid #b8daff;
+  color: #004085;
+  padding: 20px; /* Padding explícito adicionado */
+  border-radius: 12px;
+}
+
+.help-box .box-title {
+  color: #007BFF;
+  font-size: 16px;
+}
+
+.help-box .box-subtitle {
+  color: #004085;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact-icon {
+    color: #007BFF;
+    font-size: 14px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .search-box {
+    padding: 0;
+  }
+  .acompanhar-card {
+    padding: 20px;
+  }
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+  .timeline-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .timeline-date {
+    margin-top: 5px;
+  }
+  .status-alert-box {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      text-align: left;
+  }
+}

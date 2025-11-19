@@ -1,0 +1,370 @@
+/* ---------------------------------- */
+/* 1. Importação da Fonte Outfit */
+/* ---------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+/* ---------------------------------- */
+/* Container Geral e Fundo */
+/* ---------------------------------- */
+.admin-dashboard-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #F8FDF9;
+  font-family: 'Outfit', sans-serif; 
+}
+
+/* ---------------------------------- */
+/* Navbar de Administração (CLARO com detalhes AZUIS) */
+/* ---------------------------------- */
+.admin-navbar {
+  width: 100%;
+  background-color: white; 
+  color: #333;
+  padding: 15px 30px; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); 
+}
+
+.admin-navbar-left,
+.admin-navbar-right {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.admin-navbar-left {
+  gap: 20px;
+}
+
+.admin-navbar-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.admin-logo {
+  height: 40px; 
+}
+
+.admin-navbar .nav-link {
+  color: #333; 
+  text-decoration: none;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-bottom 0.2s;
+}
+
+.admin-navbar .nav-link.active {
+  /* Link ativo com cor AZUL */
+  color: #007BFF; 
+  border-bottom-color: #007BFF; 
+}
+
+.admin-navbar .nav-link:hover {
+  color: #007BFF;
+}
+
+.admin-navbar .btn-sair {
+  /* Botão de Sair com estilo AZUL */
+  background-color: #007BFF; 
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: background-color 0.2s;
+}
+
+.admin-navbar .btn-sair:hover {
+  background-color: #0056b3; /* Azul mais escuro no hover */
+}
+
+/* ---------------------------------- */
+/* Conteúdo Principal */
+/* ---------------------------------- */
+.dashboard-content {
+  padding: 30px;
+  flex-grow: 1;
+}
+
+/* 1. Cards de Métricas (Reutilizado no Dashboard) */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.metric-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.metric-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.metric-value {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.metric-icon {
+  font-size: 32px;
+}
+
+.metric-title {
+  font-size: 14px;
+  color: #777;
+  font-weight: 500;
+}
+
+/* 2. Painel de Lista (Matrículas Recentes/Pendentes) */
+.recent-applications-panel {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.panel-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Título principal da tela de Listagem de Matrículas Pendentes */
+.panel-title-main {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ---------------------------------- */
+/* Estilos da Lista de Matrículas (Dashboard e Pendentes) */
+/* ---------------------------------- */
+
+.applications-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.application-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #f0f0f0;
+  cursor: pointer; /* Indica que é clicável no Dashboard */
+}
+
+.application-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Estilos para a lista detalhada (MatriculasPendentes.jsx) */
+.application-list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.application-list-item:hover {
+    background-color: #f7f7f7;
+}
+
+.item-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.item-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 3px;
+}
+
+.item-protocol {
+    font-size: 12px;
+    color: #777;
+}
+
+.item-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.item-date {
+    font-size: 14px;
+    color: #555;
+    font-weight: 500;
+}
+
+/* Botão Analisar */
+.btn-analisar {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: background-color 0.2s;
+}
+
+.btn-analisar:hover {
+    background-color: #0056b3;
+}
+
+/* Informações Básicas dos Itens (Reutilizado do Dashboard) */
+.app-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.app-name-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 3px;
+}
+
+.app-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.app-details {
+  font-size: 12px;
+  color: #777;
+}
+
+.app-date {
+  font-size: 14px;
+  color: #555;
+  font-weight: 500;
+}
+
+/* Estilos de Status (Tags) */
+.app-status {
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.status-aprovado {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status-pendente {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status-recusado {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* ---------------------------------- */
+/* Utilitários da Lista Pendente */
+/* ---------------------------------- */
+
+.list-header-bar {
+    margin-bottom: 25px;
+}
+
+.btn-back-admin {
+    background: none;
+    border: none;
+    color: #007BFF;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: color 0.2s;
+    padding: 0;
+}
+
+.btn-back-admin:hover {
+    color: #0056b3;
+}
+
+.list-search-bar {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 8px 15px;
+    margin-bottom: 20px;
+    max-width: 400px;
+}
+
+.list-search-bar input {
+    border: none;
+    outline: none;
+    flex-grow: 1;
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
+.list-search-bar .search-icon {
+    color: #007BFF;
+    font-size: 16px;
+}
+
+.no-results {
+    text-align: center;
+    padding: 40px;
+    color: #777;
+    font-size: 16px;
+}

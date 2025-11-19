@@ -1,0 +1,97 @@
+/* src/components/StepsSection.css */
+
+.steps-section {
+  width: 100%;
+  padding: 60px 20px 80px 20px; /* Mais padding no final */
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #fcfffc;
+}
+
+.steps-title {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 50px;
+}
+
+.steps-container {
+  display: grid;
+  /* Cria 4 colunas em telas grandes */
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1200px; /* Limita a largura máxima */
+  margin: 0 auto;
+}
+
+.step-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  text-align: center; /* Centraliza todo o texto do card */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.step-icon-wrapper {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px auto; /* Centraliza o círculo */
+}
+
+.step-icon {
+  font-size: 2rem;
+}
+
+/* Cores dos ícones baseadas no design */
+.icon-1 { background-color: #e9f5e9; color: #7CB342; }
+.icon-2 { background-color: #e9f5e9; color: #7CB342; }
+.icon-3 { background-color: #e9f5e9; color: #7CB342; } /* Amarelo/Laranja */
+.icon-4 { background-color: #e9f5e9; color: #7CB342; }
+
+.step-label {
+  font-size: 0.9rem;
+  color: #888;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.step-card-title {
+  font-size: 1.3rem;
+  color: #333;
+  margin: 10px 0;
+}
+
+.step-description {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* --- Media Queries para Responsividade --- */
+
+@media (max-width: 1000px) {
+  .steps-container {
+    /* 2 colunas em tablets */
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .steps-title {
+    font-size: 2rem;
+  }
+  
+  .steps-container {
+    /* 1 coluna em celulares */
+    grid-template-columns: 1fr;
+  }
+}

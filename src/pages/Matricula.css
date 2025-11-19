@@ -1,0 +1,307 @@
+/* ---------------------------------- */
+/* Geral e Container */
+/* ---------------------------------- */
+.matricula-page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #F8FDF9; /* Fundo verde claríssimo */
+}
+
+/* ---------------------------------- */
+/* Card Principal e Indicadores */
+/* ---------------------------------- */
+
+.matricula-card {
+  background-color: #ffffff;
+  width: 90%;
+  max-width: 900px; /* Largura maior para o formulário de etapas */
+  padding: 40px;
+  margin-top: 30px; 
+  margin-bottom: 50px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Barra de Progresso --- */
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.progress-bar-container {
+  background-color: #e0e0e0;
+  height: 10px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: #7DB634; /* Verde principal */
+  border-radius: 5px;
+  transition: width 0.4s ease-in-out;
+}
+
+/* --- Indicadores de Etapas --- */
+
+.steps-indicator {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  cursor: default;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin: 0 5px;
+}
+
+.step-item.active {
+  background-color: #f7fff7; /* Fundo leve para a etapa ativa */
+  border-color: #7DB634;
+  box-shadow: 0 0 5px rgba(125, 182, 52, 0.3);
+}
+
+.step-item .step-icon {
+  font-size: 24px;
+  margin-bottom: 5px;
+  color: #7DB634;
+}
+
+.step-item.active .step-icon {
+  color: #7DB634; /* Ícone verde na etapa ativa */
+}
+
+.step-title {
+  font-size: 12px;
+  color: #555;
+}
+
+/* ---------------------------------- */
+/* Conteúdo e Formulário */
+/* ---------------------------------- */
+
+.step-form-content {
+  padding: 20px 0;
+}
+
+.step-title-main {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.step-subtitle {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.form-row {
+  margin-bottom: 20px;
+  display: block;
+}
+
+.form-row label {
+  display: block;
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.form-row input,
+.form-row select {
+  width: 100%;
+  padding: 12px 15px; /* Padrão de padding ajustado para ser consistente */
+  border: 1px solid #AECB86;
+  color: #333; /* Cor do texto padrão */
+  background-color: #ffffff;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.form-row input:focus,
+.form-row select:focus {
+  border-color: #7DB634;
+}
+
+.form-row-split {
+  display: flex;
+  gap: 20px;
+}
+
+.input-split-half {
+  flex: 1;
+}
+
+/* --- Estilos Específicos para Select (Dropdown) --- */
+.form-row select {
+  /* Remove a aparência nativa */
+  appearance: none; 
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  
+  /* Adiciona ícone de seta customizado */
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="%237DB634" d="M7 10l5 5 5-5z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 35px; /* Adiciona espaço para o ícone */
+}
+
+/* ---------------------------------- */
+/* Documentos (Etapa 4) - Novo Bloco */
+/* ---------------------------------- */
+
+.document-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 10px;
+}
+
+.upload-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fcfcfc;
+}
+
+.upload-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.upload-label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+.upload-details {
+    font-size: 12px;
+    color: #999;
+    margin-top: 2px;
+}
+
+.upload-action {
+    display: flex;
+    align-items: center;
+}
+
+/* Esconder o input file padrão */
+.input-file-hidden {
+    width: 0.1px;
+    height: 0.1px;
+    opacity: 0;
+    overflow: hidden;
+    position: absolute;
+    z-index: -1;
+}
+
+/* Botão de upload estilizado */
+.btn-upload {
+    background-color: #f0f0f0;
+    color: #777;
+    border: 1px solid #ccc;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+}
+
+.btn-upload:hover {
+    background-color: #e0e0e0;
+    border-color: #b0b0b0;
+}
+
+.icon-upload {
+    margin-right: 8px;
+    color: #7DB634; /* Ícone verde sutil */
+}
+
+/* Indicador de Sucesso */
+.upload-success {
+    display: flex;
+    align-items: center;
+    color: #7DB634;
+    font-size: 14px;
+    font-weight: 500;
+    max-width: 150px; 
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.upload-success .icon-success {
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+/* ---------------------------------- */
+/* Rodapé de Navegação */
+/* ---------------------------------- */
+
+.form-navigation-footer {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 30px;
+  border-top: 1px solid #eee;
+  margin-top: 20px;
+}
+
+.btn-voltar-etapa {
+  background-color: #f0f0f0;
+  color: #777;
+  border: 1px solid #ccc;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.btn-voltar-etapa:hover {
+  background-color: #e0e0e0;
+}
+
+.btn-proximo {
+  background-color: #7DB634;
+  color: white;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+  display: flex; 
+  align-items: center;
+}
+
+.btn-proximo:hover {
+  background-color: #6CA02B;
+}
